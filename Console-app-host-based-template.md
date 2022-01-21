@@ -11,7 +11,7 @@ public class Program
         var host = Host.CreateDefaultBuilder(args)
             .ConfigureLogging(logging =>
             {
-                // This supressess Logging output to console screen
+                // This supressess Logging output to console screen or anywhere
                 logging.ClearProviders();
             })
             .Build();
