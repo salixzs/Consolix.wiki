@@ -4,6 +4,8 @@ When you create new Console application from standard Visual Studio Console temp
 Then replace contents of `Program.cs` class with this code:
 
 ```c#
+using Microsoft.Extensions.Hosting;
+
 public class Program
 {
     public static async Task<int> Main(string[] args)
