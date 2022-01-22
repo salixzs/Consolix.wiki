@@ -2,9 +2,13 @@ After host-based template is create, now is the time to add Consolix to picture.
 
 First add reference to Consolix NuGet package.
 
+**NOTE:** Namespace to import is `Salix.Extensions`. This is to avoid namespace and class name collision and allow to use `System.Console` namespace along with `Consolix`.
+
 Then append some more lines to `Program.cs` file as shown here (resulting contents):
 
 ```c#
+using Salix.Extensions;
+
 public class Program
 {
     public static async Task<int> Main(string[] args)
