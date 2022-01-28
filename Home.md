@@ -4,22 +4,22 @@ Package expects console application to be created as hosted application, using d
 
 # Package provides:
 
-* Creating console commands as separate classes based on provided interface:
-  * Necessary command parameter wiring via attribute use on command class properties (read/mapped from command line or from configuration file).
+* Creating [console commands](Commands) as separate classes based on provided interface:
+  * Necessary command [parameter wiring via attribute](Parameters) use on command class properties (read/mapped from command line or from configuration file).
   * Automated validation of parameters and their presence (if mandatory).
   * Automated command(s) on-screen help generation.
   * One (default to run) or multiple command (specify in command line) possibility.
-* Output helpers (with colors!):
+* [Output helpers](Output-helpers) (with colors!):
   * Simple output coloring (both foreground and background colors).
   * Interpolated string bi-coloring.
   * Clear line, overwrite line.
-  * Setting predefined color scheme from 4 available in package.
+  * Setting predefined [color scheme](Color-schemes) from 4 available in package.
   * Simple menu.
-  * Busy indicator (spinner) for long process visualization (does not block working thread).
+  * [Busy indicator (spinner)](Spinner) for long process visualization (does not block working thread).
     * Working status messages along with spinner.
     * Elapsed time display for process.
     * Inline Progress bar.
-  * Progress bar
+  * [Progress bar](Progress-bar)
     * Based on currentStep/totalSteps.
     * Shows execution time along with percents.
 * Input helpers:
