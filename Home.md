@@ -1,6 +1,6 @@
 Console tools are quick way to have something done, which is not a regular thing to do. Unfortunately the possibilities of console application and default Visual Studio template leaves space for may improvements, which are covered in this console extensions package.
 
-Package expects console application to be created as hosted application, using dependency injection and other possibilities usually available by default in ASP.NET applications. This includes logging availability and configuration file usage, too.
+To use commands and parameter parsing/mapping to command properties, package expects console application to be created as hosted application, using dependency injection and other possibilities usually available by default in ASP.NET applications. This includes logging availability and configuration file usage, too.
 
 # Package provides:
 
@@ -22,7 +22,7 @@ Package expects console application to be created as hosted application, using d
   * [Progress bar](Progress-bar)
     * Based on currentStep/totalSteps.
     * Shows execution time along with percents.
-* Input helpers:
+* [Input helpers](Input-helpers):
   * Password input (entered characters replaced with asterisk (*) on screen).
   * Wait for specific keys.
   * Wait for Enter; Wait for Escape.

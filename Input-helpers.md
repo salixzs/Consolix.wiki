@@ -63,3 +63,15 @@ int selectedItem = Consolix.MenuSelectSingle(menuItems);
 
 Apart from defining menu items, you can provide menu options as additional parameter for `MenuSelectSingle()` method. Parameter is of predefined data contract, containing setup of prompts, and colors for menu if you want it to be a bit different.
 
+```C#
+var menuSettings = new SelectSingleSettings
+{
+    Caption = "Choose work to be done",
+    SelectedBackgroundColor = ConsoleColor.DarkYellow
+};
+int selectedItem = Consolix.MenuSelectSingle(items, menuSettings);
+
+```
+
+Menu options are described in source file [HERE](https://github.com/salixzs/Consolix/blob/main/Source/SelectSingleSettings.cs).
+
