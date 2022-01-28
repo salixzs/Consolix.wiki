@@ -5,3 +5,10 @@ Additionally as components there is
 
 Both components has ability to show elapsed time.
 See separate pages on possibilities and usage approaches. 
+
+See detailed descriptions of:
+
+* [Color schemes](Color-schemes.md)
+* [Colored output](Colored-output.md)
+* [Spinner (busy indicator)](Spinner.md)
+* [Progress bar](Progress-bar.md)

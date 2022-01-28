@@ -14,6 +14,8 @@ spinner.Stop();
 And on screen default spinner is used (on current line, clearing line beforehand):\
 ![Simple spinner](simple_slashes.gif)
 
+After `Stop()` method you can read `ElapsedTime` property of spinner if needed for some global elapsed time calculations.
+
 # Spinner variations
 
 There are few variations on how spinner looks, which can be specified as parameter to its constructor. Also you can set a color in which spinner is displayed.
