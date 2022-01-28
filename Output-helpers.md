@@ -8,7 +8,7 @@ See separate pages on possibilities and usage approaches.
 
 See detailed descriptions of:
 
-* [Color schemes](Color-schemes.md)
-* [Colored output](Colored-output.md)
-* [Spinner (busy indicator)](Spinner.md)
-* [Progress bar](Progress-bar.md)
+* [Color schemes](Color-schemes)
+* [Colored output](Colored-output)
+* [Spinner (busy indicator)](Spinner)
+* [Progress bar](Progress-bar)
