@@ -3,3 +3,4 @@
   * [Adding Consolix](Add-Consolix-to-template)
   * [Add command](Add-Command)
 * [Output helpers](Output-helpers)
+  * [Spinner (busy)](https://github.com/salixzs/Consolix/wiki/Spinner-(busy))
