@@ -1,4 +1,8 @@
-After host-based template is create, now is the time to add Consolix to picture.
+**NOTE:** If you intend to use only colored output helpers, input helpers and spinner/progress bar, you can do that in any type of console application right from standard Visual Studio Console application template code, just add reference to Consolix and use its extensions methods.
+
+This below is only when you intend to use also Commands and argument parsing features.
+
+[After host-based template is created](Hostbased-template), now is the time to add Consolix commands to the picture.
 
 First add reference to Consolix NuGet package.
 
