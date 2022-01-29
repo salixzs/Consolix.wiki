@@ -1,6 +1,8 @@
 * [Consolix](Home)
 * [Host-based template](Hostbased-template)
   * [Adding Consolix](Add-Consolix)
+  * [Logging](Logging)
+  * [Configuration](Configuration)
 * [Commands](Commands)
   * [Add command](Add-Command)
   * [Parameter parsing](Parameters)
