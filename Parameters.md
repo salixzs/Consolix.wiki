@@ -1,4 +1,4 @@
-To be able to pass additional data to command ([described here](Add-Command)), you can add additional properties to command class. 
+To be able to pass additional data to [command](Add-Command), you can add additional **properties to command class**. 
 
 These properties should have special attribute describing how to find it within given arguments to console application and also its help text.
 
