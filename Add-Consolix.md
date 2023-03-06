@@ -75,3 +75,5 @@ public class Program
     }
 }
 ```
+
+> Ready-made empty VS Solution template: <a href="https://github.com/salixzs/ProjectTemplates/tree/main/ConsoleTool">ConsoleTool</a>
