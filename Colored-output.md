@@ -23,3 +23,15 @@ Consolix.WriteLine("Total: {0}", ConsoleColor.Gray, ConsoleColor.Yellow, 935.23)
 ```
 
 Color gets reset to previously used after method usage.
+
+## Position
+
+Consolix has CursorPosition Class to store and set cursor position in console for absolute output needs.
+
+```c#
+var currentPosition = CursorPosition.Current();
+Consolix.WriteLine("Moving to next line.");
+currentPosition.MoveTo(); // Return back to saved position
+
+Consolix.Write("Output in saved position", ConsoleColor.Green, currentPosition);
+``` 
